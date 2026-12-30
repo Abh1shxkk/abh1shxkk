@@ -5,7 +5,9 @@
 
 <p>
   <a href="https://abhishekdev.online"><b>abhishekdev.online</b></a> ·
+  <a href="https://abhishekdev.online/services">services</a> ·
   <a href="https://abhishekdev.online/blog">blog</a> ·
+  <a href="https://abhishekdev.online/contact">start a project</a> ·
   <a href="https://linkedin.com/in/abhishek-chauhan-880496394">linkedin</a> ·
   <a href="mailto:abhichauhan200504@gmail.com">email</a>
 </p>
